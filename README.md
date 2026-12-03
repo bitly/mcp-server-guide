@@ -227,3 +227,7 @@ See the [MCP Changelog](https://dev.bitly.com/bitly-mcp/overview/mcp-changelog/)
 ## **Support**
 
 Questions or problems? Contact [Bitly API support](https://bitly.is/API-support).
+
+## **Brand and icon guidelines**
+
+See the [Bitly Brand Usage Guidelines](https://brand.bitly.net/7c7f5d75d/p/39f76a-bitly) for how to use the Bitly name and logo.
