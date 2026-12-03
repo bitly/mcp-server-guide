@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bitly",
+  "description": "Plugin that includes the Bitly MCP server and Skills for common workflows.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Bitly",
+    "url": "https://bitly.com"
+  },
+  "homepage": "https://github.com/bitly/mcp-server-guide",
+  "repository": "https://github.com/bitly/mcp-server-guide",
+  "license": "MIT",
+  "keywords": [
+    "bitly",
+    "url-shortener",
+    "short-links",
+    "qr-codes",
+    "analytics",
+    "mcp"
+  ]
+}
