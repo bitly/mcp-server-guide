@@ -1,6 +1,6 @@
 # Reporting tools and metric semantics
 
-Based on connected Bitly definitions inspected October 5, 2026 — exposed interfaces, not validated live behavior. Discover current host-prefixed actions/schemas before calling; use structured JSON where supported.
+Based on connected Bitly tool definitions as exposed when this skill was written — exposed interfaces, not validated live behavior. Discover current host-prefixed actions/schemas before calling; use structured JSON where supported.
 
 ## Resolve scope
 
@@ -37,7 +37,7 @@ Default full-report facets: group clicks/countries+cities+device_os; engagements
 
 Request enough rows for meaningful leaders/movers in both periods, following pagination or larger size where accepted. A segment absent from a limited top list is unavailable, not zero — compare only the union of verified values. Match cities by country/region/subregion as well as name; retain unknown categories and keep direct/missing referrers distinct from attributable channels (a destination UTM is a link label, not referrer evidence).
 
-Live reads (Oct 6, 2026) showed facet rows labeled `clicks` even for engagement/scan datasets, with cities also returning `other_metrics`; `summary.total_value` reflects returned rows, not the whole-group total (example: top-100 cities plus the other-city bucket summed short of the verified group total, and countries had a similar uncovered remainder). Reconcile returned rows and residual buckets against the independently verified total; label gaps as unclassified/unreturned coverage without assuming cause, and never use returned-row totals as whole-group share denominators. Empty QR city rows with scans in `other_city_clicks` mean missing city detail, not zero scans.
+Observed responses have shown facet rows labeled `clicks` even for engagement/scan datasets, with cities also returning `other_metrics`; `summary.total_value` reflects returned rows, not the whole-group total (example: top-100 cities plus the other-city bucket summed short of the verified group total, and countries had a similar uncovered remainder). Reconcile returned rows and residual buckets against the independently verified total; label gaps as unclassified/unreturned coverage without assuming cause, and never use returned-row totals as whole-group share denominators. Empty QR city rows with scans in `other_city_clicks` mean missing city detail, not zero scans.
 
 Exposed analytics arguments give one dimension, scope ID, dates and size — no cross-filter or joint dimension. Independent facets support only parallel-trend statements, not channel-by-country counts (a shared multi-channel link can't be isolated by one referrer row). Where a joint claim is needed, resolve a verified channel-specific link cohort via metadata/tags/UTMs and aggregate its geography across both periods, deduplicated and labeled for completeness; otherwise say the intersection is unavailable and suggest a tracked-link cohort or a source with joint event data.
 

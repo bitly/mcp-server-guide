@@ -2,7 +2,7 @@
 name: bitly-account-snapshot
 description: Produce a read-only Bitly account overview combining user identity and creation dates, organization plan, accessible groups, configured domains, link defaults, and retained link/QR/Page counts, with grounded observations and clear coverage limits. Use for broad account or workspace snapshots; isolated settings, domain, or metric lookups use ordinary Bitly tools.
 metadata:
-  version: "0.3.2"
+  version: "0.3.3"
 ---
 
 # Bitly account snapshot
@@ -33,7 +33,7 @@ Read selected-group details and preferences. Distinguish configured domains from
 
 For domains, prefer organization-scoped setup reads when available. The cross-organization member domain list shows only verified, usable domains with no setup state — filter by verified group/organization association and disclose that pending/error domains won't appear there. Admin-level domain reads expose setup status and attached groups; use per-domain detail reads only for a relevant unresolved issue. Use plain language — "verified" means Bitly confirmed setup, "active" means enabled, "available to this group" means the group may use it — and name the actual domain. Report verified/pending/error/unavailable exactly from evidence; a domain's presence in a list doesn't prove verification, TLS health or availability to every group, and don't infer broken configuration from empty redirect settings or HTTPS-flag differences without confirmed semantics.
 
-For plan features/limits/eligibility, check current https://bitly.com/pages/pricing (including detailed comparison rows), citing the page and date checked — skip this for plan-name-only reporting, and prefer live account evidence for legacy/custom plans. Distinguish published allowance from remaining quota, billing renewal and reset schedule; don't infer Enterprise limits, subtract historical counts from monthly allowances, equate clicks with allowance consumption, or forecast capacity without a supported allowance endpoint. Unavailable quota/billing fields stay unavailable — this skill doesn't replace allowance forecasting.
+For plan features/limits/eligibility, check current [https://bitly.com/pages/pricing](https://bitly.com/pages/pricing) (including detailed comparison rows), citing the page and date checked — skip this for plan-name-only reporting, and prefer live account evidence for legacy/custom plans. Distinguish published allowance from remaining quota, billing renewal and reset schedule; don't infer Enterprise limits, subtract historical counts from monthly allowances, equate clicks with allowance consumption, or forecast capacity without a supported allowance endpoint. Unavailable quota/billing fields stay unavailable — this skill doesn't replace allowance forecasting.
 
 ## Count retained assets, not analytics
 

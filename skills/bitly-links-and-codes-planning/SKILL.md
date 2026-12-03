@@ -2,7 +2,7 @@
 name: bitly-links-and-codes-planning
 description: Plan coordinated Bitly links and QR codes for customer campaigns and placements, with clear custom naming, optional tracking, and account-aware branding. Present a proposal before creating approved assets. Simple shortening of one URL can use the ordinary Bitly tool.
 metadata:
-  version: "0.3.3"
+  version: "0.3.4"
 ---
 
 # Bitly Links and Codes Planning
