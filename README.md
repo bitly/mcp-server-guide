@@ -13,7 +13,7 @@ Full documentation lives at [dev.bitly.com/bitly-mcp](https://dev.bitly.com/bitl
 * **Understand performance.** Get clicks and scans by country, device, referrer, or over time, for your links, QR Codes, and landing pages.
 * **Set up dynamic routing.** Send visitors to different destinations by country, region, device, or OS, and set a link or QR Code to stop working on a date you choose.
 * **Manage custom domains.** Connect a domain you own, register your complimentary domain, or check DNS status.
-* **Build landing pages.** Create, edit, template, and publish Bitly Sites and their content blocks, including link-in-bios and digital business cards.
+* **Build landing pages.** Create, edit, template, and publish Bitly Pages and their content blocks, including link-in-bios and digital business cards.
 * **Work in bulk.** Upload CSV or XLSX files to create links, and export link and QR Code data as CSV.
 * **Check your account.** Review your organizations, groups, default domains, and plan limits and usage.
 
@@ -176,7 +176,7 @@ Describe the outcome you want, not the tool name. The more context you give, the
 * "Show me how all my 'spring-campaign' links are performing, including top countries, channels, and devices."
 * "Archive all links tagged 'test' that have fewer than 5 clicks."
 * "Create a QR Code for our menu with my brand colors."
-* "Create a Bitly Site for my link-in-bio, with buttons for our menu, online ordering, and social links."
+* "Create a Bitly Page for my link-in-bio, with buttons for our menu, online ordering, and social links."
 * "Suggest available custom domains for my brand."
 
 More examples are in [Usage Examples](https://dev.bitly.com/bitly-mcp/using-the-bitly-mcp-server/usage-examples/).
@@ -196,9 +196,9 @@ The server provides tools in these areas. See the [MCP Tools Reference](https://
 
 * **Links:** create, read, update, delete, and bulk-edit short links.
 * **QR Codes:** create, read, update, and list QR Codes, and retrieve the image.
-* **Analytics:** link, group, QR Code, and Bitly Site performance.
+* **Analytics:** link, group, QR Code, and Bitly Page performance.
 * **Custom domains:** validate, connect, verify, register, and configure domains.
-* **Bitly Sites:** create, edit, template, and publish landing pages and add content to the site.
+* **Bitly Pages:** create, edit, template, and publish landing pages and add content to the page.
 * **Bulk uploads and export:** upload files and export data as CSV.
 * **Account, organizations, and groups:** profile, groups, default domains, and plan limits.
 
@@ -209,7 +209,7 @@ Every tool accepts a `response_format` parameter. It defaults to `text`, and `js
 * Dynamic routing allows up to 10 rules per link or QR Code.
 * Bulk link updates handle up to 100 links per request. One invalid link fails the whole request, and changes apply asynchronously.
 * You can delete a short link only if it has not been edited.
-* Deleting a Bitly Site takes the live version down.
+* Deleting a Bitly Page takes the live version down.
 * Domain DNS verification is asynchronous and can take 24 to 48 hours. Each organization has one pending custom domain slot.
 * Registering a complimentary domain cannot be undone and uses your allowance.
 * Features vary by plan. Detailed plan information can be found [here](https://bitly.com/pages/pricing/).
@@ -227,7 +227,3 @@ See the [MCP Changelog](https://dev.bitly.com/bitly-mcp/overview/mcp-changelog/)
 ## **Support**
 
 Questions or problems? Contact [Bitly API support](https://bitly.is/API-support).
-
-## **Brand and icon guidelines**
-
-\[TODO: Link to Bitly brand usage guidelines for the logo and name.\]
