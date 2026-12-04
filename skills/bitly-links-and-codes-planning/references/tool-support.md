@@ -1,6 +1,6 @@
 # Campaign setup tool support
 
-Inspected October 5, 2026 — validate current schemas before relying on this. Tool names carry a host-specific prefix; use `response_format: "json"` where available. IDs here are internal inputs/outputs: show customers QR titles, not QR IDs, resolving IDs via tools rather than asking for them. Combined creation uses `qr_title`; standalone QR creation uses `title`.
+Reflects tool schemas as exposed when this skill was written — validate current schemas before relying on this. Tool names carry a host-specific prefix; use `response_format: "json"` where available. IDs here are internal inputs/outputs: show customers QR titles, not QR IDs, resolving IDs via tools rather than asking for them. Combined creation uses `qr_title`; standalone QR creation uses `title`.
 
 | Step | Capability and important fields |
 | --- | --- |

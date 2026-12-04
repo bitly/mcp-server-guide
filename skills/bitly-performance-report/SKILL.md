@@ -2,7 +2,7 @@
 name: bitly-performance-report
 description: Create executive-ready Bitly reports and robust performance analyses, including broad performance check-ins, campaign reviews, and multi-dimensional period comparisons. Include metrics, trend graphs, evidence-grounded insights and actions. Use ordinary Bitly analytics tools directly for isolated metrics, rankings, single breakdowns or chart-only requests.
 metadata:
-  version: "0.4.1"
+  version: "0.4.2"
 ---
 
 # Bitly performance report

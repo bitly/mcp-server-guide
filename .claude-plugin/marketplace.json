@@ -1,0 +1,15 @@
+{
+  "name": "bitly-mcp",
+  "description": "The Bitly MCP server and skills for Claude Code",
+  "owner": {
+    "name": "Bitly",
+    "url": "https://bitly.com"
+  },
+  "plugins": [
+    {
+      "name": "bitly",
+      "source": "./",
+      "description": "Plugin that includes the Bitly MCP server and Skills for common workflows"
+    }
+  ]
+}

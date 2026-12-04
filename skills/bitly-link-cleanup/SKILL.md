@@ -2,7 +2,7 @@
 name: bitly-link-cleanup
 description: Audit and organize existing Bitly links through a reviewed cleanup proposal for titles, tags, destinations and archive status. Use for coordinated cleanup, naming/tag consistency, or multiple link changes. Simple lookups and fully specified single-field edits can use ordinary Bitly tools directly.
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Bitly link cleanup
