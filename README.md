@@ -183,8 +183,9 @@ More examples are in [Usage Examples](https://dev.bitly.com/bitly-mcp/using-the-
 
 ## **Skills**
 
-The MCP server gives an assistant data and actions. Skills give it step-by-step guidance for completing a full workflow, so results are more consistent and you do less back and forth. This repository includes four skills, one folder each.
+The MCP server gives an assistant data and actions. Skills give it step-by-step guidance for completing a full workflow, so results are more consistent and you do less back and forth. This repository includes five skills, one folder each.
 
+* **bitly-onboarding.** Introduces what Bitly MCP can do right after you connect, tailoring the walkthrough for new users or showing existing customers a quick account summary and recent performance.
 * **bitly-links-and-codes-planning.** Plans branded links and QR Codes with clear naming and tracking, then creates and verifies the assets you approve.
 * **bitly-performance-report.** Produces an executive-ready report in your reporting time zone, with trends, breakdowns, insights, and recommended actions.
 * **bitly-account-snapshot.** Gives a read-only overview of your account: identity, plan, groups, domains, defaults, and existing assets.
