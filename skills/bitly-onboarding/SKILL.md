@@ -1,6 +1,6 @@
 ---
 name: bitly-onboarding
-description: Introduce what Bitly MCP can do right after a user connects. Branches on two paths: a new user with no links, QR Codes or Pages (told what Bitly can do and asked what they want help getting started with) and an existing customer with data (shown a quick read-only account summary, last 30 days of performance and what Bitly can do). Use after connecting Bitly, for new-user onboarding, or when the user asks what they can do with Bitly here. Campaign planning, link cleanup and deep performance analysis belong to other Bitly skills.
+description: "Introduce what Bitly MCP can do right after a user connects. Branches on two paths: a new user with no links, QR Codes or Pages (told what Bitly can do and asked what they want help getting started with) and an existing customer with data (shown a quick read-only account summary, last 30 days of performance and what Bitly can do). Use after connecting Bitly, for new-user onboarding, or when the user asks what they can do with Bitly here. Campaign planning, link cleanup and deep performance analysis belong to other Bitly skills."
 metadata:
   version: "0.5.0"
 ---
